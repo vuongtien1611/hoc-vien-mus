@@ -1,0 +1,820 @@
+{
+ "banners/hero-atelier": {
+  "sizes": [
+   [
+    800,
+    450
+   ],
+   [
+    1280,
+    720
+   ],
+   [
+    1920,
+    1080
+   ]
+  ],
+  "title": "File:Making a silver chain, 15 (25).jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Making_a_silver_chain,_15_(25).jpg",
+  "lic": "CC BY-SA 4.0",
+  "creator": "W.carter"
+ },
+ "banners/courses": {
+  "sizes": [
+   [
+    800,
+    342
+   ],
+   [
+    1280,
+    548
+   ],
+   [
+    1920,
+    822
+   ]
+  ],
+  "title": "File:Tools in Sophies Silver jewellery workshop 4.jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Tools_in_Sophies_Silver_jewellery_workshop_4.jpg",
+  "lic": "CC BY-SA 4.0",
+  "creator": "W.carter"
+ },
+ "banners/admissions": {
+  "sizes": [
+   [
+    800,
+    342
+   ],
+   [
+    1280,
+    548
+   ],
+   [
+    1920,
+    822
+   ]
+  ],
+  "title": "File:Making brass rings 1 (4).jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Making_brass_rings_1_(4).jpg",
+  "lic": "CC BY-SA 4.0",
+  "creator": "W.carter"
+ },
+ "banners/about": {
+  "sizes": [
+   [
+    800,
+    342
+   ],
+   [
+    1280,
+    548
+   ],
+   [
+    1920,
+    822
+   ]
+  ],
+  "title": "File:Traditional goldsmith engraving a ring, Goa, India.jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Traditional_goldsmith_engraving_a_ring,_Goa,_India.jpg",
+  "lic": "CC0",
+  "creator": "SerChevalerie"
+ },
+ "banners/gallery": {
+  "sizes": [
+   [
+    800,
+    343
+   ],
+   [
+    1280,
+    549
+   ],
+   [
+    1920,
+    823
+   ]
+  ],
+  "title": "Parure: Necklace, Pendant, Earrings",
+  "src": "cleveland",
+  "page": "https://clevelandart.org/art/2001.156",
+  "lic": "CC0",
+  "creator": ""
+ },
+ "banners/events": {
+  "sizes": [
+   [
+    800,
+    342
+   ],
+   [
+    1280,
+    548
+   ],
+   [
+    1920,
+    822
+   ]
+  ],
+  "title": "File:Jewelry arts class.JPG",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Jewelry_arts_class.JPG",
+  "lic": "CC BY-SA 3.0",
+  "creator": "Buyerlerdeqalardim"
+ },
+ "banners/news": {
+  "sizes": [
+   [
+    800,
+    342
+   ],
+   [
+    1280,
+    548
+   ],
+   [
+    1920,
+    822
+   ]
+  ],
+  "title": "File:Les joaillers, G.36628.jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Les_joaillers,_G.36628.jpg",
+  "lic": "CC0",
+  "creator": "Anonyme, graveur"
+ },
+ "banners/contact": {
+  "sizes": [
+   [
+    800,
+    342
+   ],
+   [
+    1280,
+    548
+   ],
+   [
+    1920,
+    822
+   ]
+  ],
+  "title": "File:Tools of a traditional goldsmith, Goa, India.jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Tools_of_a_traditional_goldsmith,_Goa,_India.jpg",
+  "lic": "CC0",
+  "creator": "SerChevalerie"
+ },
+ "banners/lecturers": {
+  "sizes": [
+   [
+    800,
+    342
+   ],
+   [
+    1280,
+    548
+   ],
+   [
+    1920,
+    822
+   ]
+  ],
+  "title": "File:Making a silver chain, 19 (25).jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Making_a_silver_chain,_19_(25).jpg",
+  "lic": "CC BY-SA 4.0",
+  "creator": "W.carter"
+ },
+ "banners/cta": {
+  "sizes": [
+   [
+    800,
+    342
+   ],
+   [
+    1280,
+    548
+   ],
+   [
+    1920,
+    822
+   ]
+  ],
+  "title": "File:Unique silver rings displayed on textured stones in a rustic setting during daylight.jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Unique_silver_rings_displayed_on_textured_stones_in_a_rustic_setting_during_daylight.jpg",
+  "lic": "CC BY 2.0",
+  "creator": "Shixart1985"
+ },
+ "courses/design-2d": {
+  "sizes": [
+   [
+    480,
+    360
+   ],
+   [
+    900,
+    675
+   ],
+   [
+    1400,
+    1050
+   ]
+  ],
+  "title": "File:Drawing, Design for a Corsage Ornament- Night, ca. 1900 (CH 18667949).jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Drawing,_Design_for_a_Corsage_Ornament-_Night,_ca._1900_(CH_18667949).jpg",
+  "lic": "Public domain",
+  "creator": "Unknown artistUnknown artist"
+ },
+ "courses/wax-carving": {
+  "sizes": [
+   [
+    480,
+    360
+   ],
+   [
+    900,
+    675
+   ],
+   [
+    1400,
+    1050
+   ]
+  ],
+  "title": "File:Lost wax 2.JPG",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Lost_wax_2.JPG",
+  "lic": "CC BY-SA 3.0",
+  "creator": "Mauro Cateb"
+ },
+ "courses/gemology": {
+  "sizes": [
+   [
+    480,
+    360
+   ],
+   [
+    900,
+    675
+   ],
+   [
+    1400,
+    1050
+   ]
+  ],
+  "title": "File:Four man-made faceted blue sapphires 3.jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Four_man-made_faceted_blue_sapphires_3.jpg",
+  "lic": "CC BY 4.0",
+  "creator": "W.carter"
+ },
+ "courses/diamond-design": {
+  "sizes": [
+   [
+    480,
+    360
+   ],
+   [
+    900,
+    675
+   ],
+   [
+    1076,
+    807
+   ]
+  ],
+  "title": "File:Mazarin cut and modern round brilliant diamonds face up (computer render).jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Mazarin_cut_and_modern_round_brilliant_diamonds_face_up_(computer_render).jpg",
+  "lic": "CC BY 4.0",
+  "creator": "Digital Gemology"
+ },
+ "courses/wax-banner": {
+  "sizes": [
+   [
+    800,
+    342
+   ],
+   [
+    1280,
+    548
+   ],
+   [
+    1920,
+    822
+   ]
+  ],
+  "title": "File:Lost wax1.JPG",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Lost_wax1.JPG",
+  "lic": "CC BY-SA 3.0",
+  "creator": "Mauro Cateb"
+ },
+ "courses/gem-banner": {
+  "sizes": [
+   [
+    800,
+    342
+   ],
+   [
+    1280,
+    548
+   ],
+   [
+    1920,
+    822
+   ]
+  ],
+  "title": "File:Many-faceted (28351033136).jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Many-faceted_(28351033136).jpg",
+  "lic": "CC BY 2.0",
+  "creator": "Sheila Sund from Salem, United States"
+ },
+ "courses/diamond-banner": {
+  "sizes": [
+   [
+    800,
+    343
+   ],
+   [
+    1280,
+    549
+   ],
+   [
+    1873,
+    803
+   ]
+  ],
+  "title": "File:Modern round brilliant and Peruzzi cut diamonds face up (computer render).jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Modern_round_brilliant_and_Peruzzi_cut_diamonds_face_up_(computer_render).jpg",
+  "lic": "CC BY 4.0",
+  "creator": "Digital Gemology"
+ },
+ "courses/design-2d-banner": {
+  "sizes": [
+   [
+    800,
+    343
+   ],
+   [
+    1280,
+    548
+   ],
+   [
+    1767,
+    757
+   ]
+  ],
+  "title": "File:Drawing, Design for a Corsage Ornament- Night, ca. 1900 (CH 18667949).jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Drawing,_Design_for_a_Corsage_Ornament-_Night,_ca._1900_(CH_18667949).jpg",
+  "lic": "Public domain",
+  "creator": "Unknown artistUnknown artist"
+ },
+ "about/hands": {
+  "sizes": [
+   [
+    480,
+    600
+   ],
+   [
+    864,
+    1080
+   ]
+  ],
+  "title": "File:Traditional goldsmith engraving a ring, Goa, India.jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Traditional_goldsmith_engraving_a_ring,_Goa,_India.jpg",
+  "lic": "CC0",
+  "creator": "SerChevalerie"
+ },
+ "about/ring-hand": {
+  "sizes": [
+   [
+    480,
+    480
+   ],
+   [
+    900,
+    900
+   ]
+  ],
+  "title": "File:Solitärring „DANKE FÜR“, drehen.jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Solit%C3%A4rring_%E2%80%9EDANKE_F%C3%9CR%E2%80%9C,_drehen.jpg",
+  "lic": "CC BY-SA 4.0",
+  "creator": "Wedo1893 (Wellendorff Gold-Creationen GmbH &amp; Co. KG) - https://www.wellendor"
+ },
+ "about/classroom": {
+  "sizes": [
+   [
+    800,
+    500
+   ],
+   [
+    1280,
+    800
+   ],
+   [
+    1920,
+    1200
+   ]
+  ],
+  "title": "File:Jewelry arts class.JPG",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Jewelry_arts_class.JPG",
+  "lic": "CC BY-SA 3.0",
+  "creator": "Buyerlerdeqalardim"
+ },
+ "about/workbench": {
+  "sizes": [
+   [
+    480,
+    360
+   ],
+   [
+    900,
+    675
+   ]
+  ],
+  "title": "File:Tools in Sophies Silver jewellery workshop 4.jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Tools_in_Sophies_Silver_jewellery_workshop_4.jpg",
+  "lic": "CC BY-SA 4.0",
+  "creator": "W.carter"
+ },
+ "about/tools": {
+  "sizes": [
+   [
+    480,
+    360
+   ],
+   [
+    900,
+    675
+   ]
+  ],
+  "title": "File:Tools of a traditional goldsmith, Goa, India.jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Tools_of_a_traditional_goldsmith,_Goa,_India.jpg",
+  "lic": "CC0",
+  "creator": "SerChevalerie"
+ },
+ "about/rolling": {
+  "sizes": [
+   [
+    480,
+    360
+   ],
+   [
+    900,
+    675
+   ]
+  ],
+  "title": "File:Laminating silver solder.JPG",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Laminating_silver_solder.JPG",
+  "lic": "CC BY-SA 4.0",
+  "creator": "Mauro Cateb"
+ },
+ "about/vise": {
+  "sizes": [
+   [
+    480,
+    600
+   ],
+   [
+    900,
+    1125
+   ]
+  ],
+  "title": "File:Abrasion à la toile émeri sur pièce en bronze tenue dans un étau de bijoutier - Mobilier national.jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Abrasion_%C3%A0_la_toile_%C3%A9meri_sur_pi%C3%A8ce_en_bronze_tenue_dans_un_%C3%A9tau_de_bijoutier_-_Mobilier_national.jpg",
+  "lic": "CC BY-SA 4.0",
+  "creator": "PaulineR83"
+ },
+ "about/torch": {
+  "sizes": [
+   [
+    480,
+    360
+   ],
+   [
+    900,
+    675
+   ]
+  ],
+  "title": "File:Soldering a silver ingot.jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Soldering_a_silver_ingot.jpg",
+  "lic": "CC BY-SA 4.0",
+  "creator": "Mauro Cateb"
+ },
+ "about/why": {
+  "sizes": [
+   [
+    480,
+    600
+   ],
+   [
+    900,
+    1126
+   ],
+   [
+    1153,
+    1442
+   ]
+  ],
+  "title": "File:Making a silver chain, 07 (25).jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Making_a_silver_chain,_07_(25).jpg",
+  "lic": "CC BY-SA 4.0",
+  "creator": "W.carter"
+ },
+ "about/sketch": {
+  "sizes": [
+   [
+    480,
+    360
+   ],
+   [
+    900,
+    675
+   ]
+  ],
+  "title": "File:Drawing, Design for fourteen earrings and pendants, 1850–75 (CH 18548101).jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Drawing,_Design_for_fourteen_earrings_and_pendants,_1850%E2%80%9375_(CH_18548101).jpg",
+  "lic": "Public domain",
+  "creator": "Unknown artistUnknown artist"
+ },
+ "about/soldering": {
+  "sizes": [
+   [
+    480,
+    360
+   ],
+   [
+    900,
+    675
+   ]
+  ],
+  "title": "File:Making brass rings 1 (4).jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Making_brass_rings_1_(4).jpg",
+  "lic": "CC BY-SA 4.0",
+  "creator": "W.carter"
+ },
+ "lecturers/design-2d": {
+  "sizes": [
+   [
+    480,
+    640
+   ],
+   [
+    900,
+    1200
+   ]
+  ],
+  "title": "File:Travail d'une pièce sur étau de bijoutier à la lime aiguille - Mobilier national.jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Travail_d%27une_pi%C3%A8ce_sur_%C3%A9tau_de_bijoutier_%C3%A0_la_lime_aiguille_-_Mobilier_national.jpg",
+  "lic": "CC BY-SA 4.0",
+  "creator": "PaulineR83"
+ },
+ "lecturers/design-3d": {
+  "sizes": [
+   [
+    480,
+    640
+   ],
+   [
+    900,
+    1201
+   ]
+  ],
+  "title": "File:Creating the Cornrow collection is inspired by cornrows, an ancient African hairstyle symbolizing identity, resistance, and individuality. 05.jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Creating_the_Cornrow_collection_is_inspired_by_cornrows,_an_ancient_African_hairstyle_symbolizing_identity,_resistance,_and_individuality._05.jpg",
+  "lic": "CC BY-SA 4.0",
+  "creator": "Thabisilem"
+ },
+ "lecturers/wax": {
+  "sizes": [
+   [
+    480,
+    640
+   ],
+   [
+    900,
+    1200
+   ]
+  ],
+  "title": "File:High-heel master model 01.jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:High-heel_master_model_01.jpg",
+  "lic": "CC BY-SA 4.0",
+  "creator": "Mauro Cateb"
+ },
+ "lecturers/gemology": {
+  "sizes": [
+   [
+    480,
+    641
+   ],
+   [
+    900,
+    1201
+   ]
+  ],
+  "title": "File:Solitärring „DANKE FÜR“, drehen.jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Solit%C3%A4rring_%E2%80%9EDANKE_F%C3%9CR%E2%80%9C,_drehen.jpg",
+  "lic": "CC BY-SA 4.0",
+  "creator": "Wedo1893 (Wellendorff Gold-Creationen GmbH &amp; Co. KG) - https://www.wellendor"
+ },
+ "lecturers/goldsmith": {
+  "sizes": [
+   [
+    480,
+    640
+   ],
+   [
+    900,
+    1201
+   ]
+  ],
+  "title": "File:Making a silver chain, 17 (25).jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Making_a_silver_chain,_17_(25).jpg",
+  "lic": "CC BY-SA 4.0",
+  "creator": "W.carter"
+ },
+ "workshop/classroom": {
+  "sizes": [
+   [
+    480,
+    320
+   ],
+   [
+    900,
+    600
+   ],
+   [
+    1400,
+    933
+   ]
+  ],
+  "title": "File:Jewelry arts class.JPG",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Jewelry_arts_class.JPG",
+  "lic": "CC BY-SA 3.0",
+  "creator": "Buyerlerdeqalardim"
+ },
+ "workshop/exhibition": {
+  "sizes": [
+   [
+    480,
+    320
+   ],
+   [
+    900,
+    600
+   ],
+   [
+    1400,
+    933
+   ]
+  ],
+  "title": "Dragon Fly Brooch",
+  "src": "cleveland",
+  "page": "https://clevelandart.org/art/1964.448",
+  "lic": "CC0",
+  "creator": "René Lalique (French, 1860–1945)"
+ },
+ "workshop/wax": {
+  "sizes": [
+   [
+    480,
+    320
+   ],
+   [
+    900,
+    600
+   ],
+   [
+    1400,
+    933
+   ]
+  ],
+  "title": "File:3 wax rings (1).jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:3_wax_rings_(1).jpg",
+  "lic": "CC BY-SA 3.0",
+  "creator": "Mauro Cateb"
+ },
+ "news/gemstones": {
+  "sizes": [
+   [
+    480,
+    320
+   ],
+   [
+    900,
+    600
+   ],
+   [
+    1400,
+    933
+   ]
+  ],
+  "title": "File:Faceted natural Moldavite - Moldavite gemstones.jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Faceted_natural_Moldavite_-_Moldavite_gemstones.jpg",
+  "lic": "CC BY 4.0",
+  "creator": "AdamStejskal"
+ },
+ "news/rings": {
+  "sizes": [
+   [
+    480,
+    320
+   ],
+   [
+    900,
+    600
+   ],
+   [
+    1400,
+    933
+   ]
+  ],
+  "title": "File:Making brass rings 2 (4).jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Making_brass_rings_2_(4).jpg",
+  "lic": "CC BY-SA 4.0",
+  "creator": "W.carter"
+ },
+ "news/diamonds": {
+  "sizes": [
+   [
+    480,
+    320
+   ],
+   [
+    900,
+    600
+   ],
+   [
+    1400,
+    934
+   ]
+  ],
+  "title": "File:Diamond ring by Ernst Vikne.jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Diamond_ring_by_Ernst_Vikne.jpg",
+  "lic": "CC BY-SA 2.0",
+  "creator": "Ernst Vikne"
+ },
+ "news/design": {
+  "sizes": [
+   [
+    480,
+    320
+   ],
+   [
+    900,
+    600
+   ]
+  ],
+  "title": "File:Drawing, Design for a Necklace with Fish Motif, 1900–05 (CH 18648449-2).jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Drawing,_Design_for_a_Necklace_with_Fish_Motif,_1900%E2%80%9305_(CH_18648449-2).jpg",
+  "lic": "Public domain",
+  "creator": "Unknown artistUnknown artist"
+ },
+ "news/stones": {
+  "sizes": [
+   [
+    480,
+    320
+   ],
+   [
+    900,
+    600
+   ]
+  ],
+  "title": "File:Four man-made faceted magenta rubies 1.jpg",
+  "src": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Four_man-made_faceted_magenta_rubies_1.jpg",
+  "lic": "CC BY 4.0",
+  "creator": "W.carter"
+ }
+}

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Domain cần xác nhận trước khi triển khai: sửa SITE_URL trong tools/config.py -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://vientrangsucmus.com/</loc></url>
+  <url><loc>https://vientrangsucmus.com/courses.html</loc></url>
+  <url><loc>https://vientrangsucmus.com/admissions.html</loc></url>
+  <url><loc>https://vientrangsucmus.com/course-design-2d.html</loc></url>
+  <url><loc>https://vientrangsucmus.com/course-design-3d.html</loc></url>
+  <url><loc>https://vientrangsucmus.com/course-wax-carving.html</loc></url>
+  <url><loc>https://vientrangsucmus.com/course-gemology.html</loc></url>
+  <url><loc>https://vientrangsucmus.com/course-diamond-design.html</loc></url>
+  <url><loc>https://vientrangsucmus.com/about.html</loc></url>
+  <url><loc>https://vientrangsucmus.com/lecturers.html</loc></url>
+  <url><loc>https://vientrangsucmus.com/gallery.html</loc></url>
+  <url><loc>https://vientrangsucmus.com/gallery-detail.html</loc></url>
+  <url><loc>https://vientrangsucmus.com/lecturer-detail.html</loc></url>
+  <url><loc>https://vientrangsucmus.com/lecturer-design-3d.html</loc></url>
+  <url><loc>https://vientrangsucmus.com/lecturer-wax.html</loc></url>
+  <url><loc>https://vientrangsucmus.com/lecturer-gemology.html</loc></url>
+  <url><loc>https://vientrangsucmus.com/lecturer-goldsmith.html</loc></url>
+  <url><loc>https://vientrangsucmus.com/events.html</loc></url>
+  <url><loc>https://vientrangsucmus.com/news.html</loc></url>
+  <url><loc>https://vientrangsucmus.com/contact.html</loc></url>
+  <url><loc>https://vientrangsucmus.com/privacy-policy.html</loc></url>
+  <url><loc>https://vientrangsucmus.com/event-detail.html</loc></url>
+  <url><loc>https://vientrangsucmus.com/event-gouache.html</loc></url>
+  <url><loc>https://vientrangsucmus.com/event-gem-talk.html</loc></url>
+  <url><loc>https://vientrangsucmus.com/event-exhibition.html</loc></url>
+  <url><loc>https://vientrangsucmus.com/article-detail.html</loc></url>
+  <url><loc>https://vientrangsucmus.com/article-lost-wax.html</loc></url>
+  <url><loc>https://vientrangsucmus.com/article-sketching.html</loc></url>
+  <url><loc>https://vientrangsucmus.com/article-mohs.html</loc></url>
+  <url><loc>https://vientrangsucmus.com/article-trends.html</loc></url>
+  <url><loc>https://vientrangsucmus.com/article-studio.html</loc></url>
+</urlset>

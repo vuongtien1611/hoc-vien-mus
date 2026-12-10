@@ -1,0 +1,5 @@
+# Với môi trường demo/staging, đổi thành 'Disallow: /'
+User-agent: *
+Allow: /
+
+Sitemap: https://vientrangsucmus.com/sitemap.xml

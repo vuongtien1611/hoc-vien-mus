@@ -1,0 +1,12 @@
+/* Điểm nhập CSS tổng — dùng khi chuyển sang Laravel (Vite/Mix).
+   Bản HTML tĩnh liên kết trực tiếp từng file để trình duyệt tải song song. */
+@import url("fonts.css");
+@import url("variables.css");
+@import url("reset.css");
+@import url("typography.css");
+@import url("layout.css");
+@import url("components.css");
+@import url("header.css");
+@import url("footer.css");
+@import url("animations.css");
+@import url("responsive.css");

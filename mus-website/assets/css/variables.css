@@ -1,0 +1,54 @@
+/* MUS Design System v3 — Modern Luxury · Minimal Editorial · Jewellery Academy */
+:root {
+  /* Bảng màu: trắng, ivory, beige nhẹ, champagne (điểm nhấn), đen thanh lịch */
+  --white: #FFFFFF;
+  --ivory: #F8F5F1;
+  --cream: #EFE7DF;
+  --soft: #F3EDE6;
+  --champagne: #C4AE92;
+  --ink: #151515;
+  --text: #151515;
+  --text-2: #666666;
+  --border: #E5E0DA;
+  --gold: #C4AE92;
+  --gold-ink: #151515;
+  --gold-light: #E5D6C2;
+  --on-dark: #F8F5F1;
+  --on-dark-2: #BDB6AE;
+  --line-dark: rgba(229, 214, 194, .3);
+  --error: #9B2C1F;
+
+  /* Các sắc nền cũ được quy về cùng một họ beige để giao diện đồng nhất */
+  --blush: #F2EAE3;
+  --mint: #F0EBE3;
+  --sky: #EEE8E1;
+  --emerald: #151515;
+  --emerald-deep: #0C0C0C;
+  --black: var(--ink);
+  --dark: #1F1F1F;
+  --brown: var(--ink);
+  --tint: var(--soft);
+
+  --serif: "Playfair Display", "Times New Roman", Georgia, serif;
+  --sans: "Be Vietnam Pro", Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --fs-hero: clamp(2.6rem, 1.4rem + 4vw, 4.75rem);
+  --fs-h1: clamp(2.3rem, 1.5rem + 2.8vw, 4rem);
+  --fs-h2: clamp(1.75rem, 1.35rem + 1.5vw, 2.75rem);
+  --fs-h3: clamp(1.3rem, 1.1rem + .6vw, 1.7rem);
+  --fs-h4: clamp(1.1rem, 1.04rem + .3vw, 1.3rem);
+  --fs-lead: clamp(1rem, .96rem + .2vw, 1.125rem);
+  --fs-body: clamp(.875rem, .85rem + .12vw, 1rem);
+  --fs-label: .6875rem;
+
+  --container: 1520px;
+  --gutter: clamp(20px, 5vw, 72px);
+  --space-section: clamp(48px, 6vw, 80px);
+  --header-h: 76px;
+  --header-h-small: 76px;
+  --announce-h: 0px;
+  --radius: 0px;
+  --ease: cubic-bezier(.22, .61, .36, 1);
+  --ease-out: cubic-bezier(.16, 1, .3, 1);
+  --t: 320ms var(--ease);
+}

@@ -1,0 +1,35 @@
+.catalog-intro { max-width: 420px; }
+#danh-sach .toolbar { border-block: 1px solid var(--border); padding-block: 16px; }
+.catalog-card { --tint: var(--cream); }
+.catalog-card[data-tone="2d"] { --tint: var(--blush); }
+.catalog-card[data-tone="3d"] { --tint: var(--sky); }
+.catalog-card[data-tone="che-tac"] { --tint: var(--mint); }
+.catalog-card[data-tone="ngoc-hoc"] { --tint: var(--sky); }
+.catalog-card[data-tone="chuyen-sau"] { --tint: var(--champagne); }
+.catalog-card__num { display: block; margin-bottom: 8px; font-family: var(--serif); font-size: 1.15rem; line-height: 1; color: var(--gold-ink); }
+.catalog-card h3 { font-size: var(--fs-h3); }
+.catalog-card__info { display: flex; gap: 28px; width: 100%; margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--border); }
+.catalog-card__info dt { font-size: .625rem; letter-spacing: .18em; text-transform: uppercase; color: var(--text-2); }
+.catalog-card__info dd { font-family: var(--serif); font-size: 1.15rem; }
+.catalog-help { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 18px; padding: clamp(28px, 3.4vw, 48px); background: var(--blush); min-height: 360px; }
+.catalog-help h3 { font-size: var(--fs-h3); }
+.catalog-help p { color: var(--text-2); max-width: 300px; }
+.is-filtered .catalog-help { display: none; }
+
+.paths { list-style: none; border-top: 1px solid rgba(23, 24, 26, .16); }
+.paths li { border-bottom: 1px solid rgba(23, 24, 26, .16); }
+.paths a { display: grid; grid-template-columns: 64px minmax(0, 1.2fr) minmax(0, 1fr) 24px; gap: 20px; align-items: center; padding: 22px 8px; transition: background var(--t), padding var(--t); }
+.paths a:hover { background: rgba(255, 255, 255, .6); padding-left: 20px; }
+.paths .icon--lg { color: var(--emerald); }
+.path__q { font-family: var(--serif); font-size: clamp(1.25rem, 1.05rem + .8vw, 1.8rem); line-height: 1.3; }
+.path__a { color: var(--emerald); font-size: .875rem; }
+.paths a > .icon:last-child { color: var(--ink); width: 20px; }
+
+@media (max-width: 767px) {
+  .paths a { grid-template-columns: 44px minmax(0, 1fr) 20px; gap: 4px 14px; }
+  .paths a .icon--lg { grid-row: span 2; width: 32px; height: 32px; }
+  .path__q { grid-column: 2; }
+  .path__a { grid-column: 2; grid-row: 2; }
+  .paths a > .icon:last-child { grid-column: 3; grid-row: 1 / span 2; }
+  .search-field { width: 100%; }
+}
