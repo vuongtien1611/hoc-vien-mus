@@ -455,7 +455,7 @@ def privacy():
 def not_found():
     # Trang 404 có thể được phục vụ ở đường dẫn lồng nhau (GitHub Pages…): đặt <base> để tài nguyên tương đối vẫn đúng.
     root = urlparse(C.SITE_URL).path if C.SITE_URL else ""
-    base = ("<script>(function(l){if(l.protocol.indexOf('http')!==0)return;var r=" + json.dumps(root) +
+    base = ("<script>(function(l){if(l.protocol.indexOf('http')!==0||/\\/404\\.html$/.test(l.pathname))return;var r=" + json.dumps(root) +
             r"||(/\.github\.io$/.test(l.hostname)?'/'+(l.pathname.split('/')[1]||'')+'/':'');r=r.replace(/\/+$/,'/');"
             "if(!r||l.pathname.replace(/[^\\/]*$/,'')===r)return;var b=document.createElement('base');b.href=r;document.head.appendChild(b)})(location)</script>\n")
     body = f'''<section class="lost" data-tone="cream">
