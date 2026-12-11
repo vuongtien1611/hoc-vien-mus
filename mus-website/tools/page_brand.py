@@ -38,7 +38,7 @@ def about():
   </div>
 </section>
 
-<section class="section section--emerald vm">
+<section class="section section--deep vm">
   <div class="container vm__grid">
     <article data-reveal><span class="label">Tầm nhìn</span><h2>Nơi ươm những nhà thiết kế</h2><p>Trở thành địa chỉ đào tạo trang sức được tin cậy, nơi kỹ nghệ kim hoàn Việt tiếp nối bằng tư duy thiết kế đương đại.</p></article>
     <article data-reveal style="--delay:140ms"><span class="label">Sứ mệnh</span><h2>Trao nghề bằng sự tận tâm</h2><p>Giúp người học đi từ đam mê đến năng lực thật: biết hình thành ý tưởng, lựa chọn vật liệu và hoàn thiện tác phẩm.</p></article>
@@ -193,7 +193,7 @@ def gallery():
   </div>
 </section>
 
-<section class="section section--dark" data-filter-scope>
+<section class="section section--white" data-filter-scope>
   <div class="container">
     <h2 class="sr-only">Toàn bộ tác phẩm</h2>
     <div class="chips chips--center chips--scroll" role="group" aria-label="Lọc theo loại tác phẩm">{chips}</div>
@@ -239,7 +239,7 @@ def gallery_detail():
 </section>
 {chapters_html}
 
-<section class="section section--emerald">
+<section class="section section--deep">
   <div class="container finished">
     <span class="label">Hoàn thiện</span>
     <h2>Thành phẩm dưới ánh sáng</h2>

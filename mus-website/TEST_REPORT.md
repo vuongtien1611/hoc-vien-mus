@@ -33,3 +33,11 @@ Ngày chạy: 2026-12-09. Máy Windows 10, Playwright (Chrome, Edge, Firefox, We
 - Kiểm tra lại: liên kết 0 lỗi; e2e Chrome 25/25; ma trận 297 lượt 0 vấn đề; Lighthouse mobile 96–97, desktop 100.
 - Sau khi đổi thư viện: liên kết 0 lỗi (5.770 tham chiếu); e2e 25/25 trên Chrome, Edge, Firefox, WebKit; ma trận 297 lượt 0 vấn đề; Lighthouse mobile 96–97, desktop 100.
 - Sau khi dùng 5 ảnh mới trong thư mục images-moi (hero xưởng, lớp thiết kế, đá quý, CAD 3D, triển lãm): liên kết 0 lỗi; e2e 25/25 trên 4 engine; ma trận 297 lượt; Lighthouse xem bên dưới.
+
+## Cập nhật: Royal Blue Luxury theo logo chính thức
+
+- Logo: dùng đúng file `images/logo/logo (2).jpg`; bản 200px giải mã giống hệt từng điểm ảnh với bản gốc, bản 104px/favicon chỉ thu nhỏ. Không có bản nền trong suốt (JPG nền xanh, không tách nền để tránh làm hỏng nét).
+- Màu: toàn bộ khai báo trong `assets/css/variables.css`; không còn mã màu rải rác trong CSS (trừ màu dữ liệu đá quý ở bảng Mohs).
+- Kiểm thử: liên kết 0 lỗi (5.911 tham chiếu); e2e 25/25 trên Chrome, Edge, Firefox, WebKit; ma trận 33 trang × 9 độ rộng = 297 lượt, 0 vấn đề (tràn ngang, ảnh hỏng, lỗi console); Lighthouse mobile 92–97 (Accessibility 100, SEO 100), desktop 100.
+- Ảnh trước/sau: `docs/redesign/truoc`, `docs/redesign/sau` (chụp toàn trang; vùng trống màu xanh/xám trong ảnh chụp mobile là do hiệu ứng hiện dần khi cuộn, trình duyệt thật hiển thị bình thường).
+- Còn tồn tại: ảnh minh họa chưa có sapphire/royal blue (cần MUS cung cấp); logo chỉ 200×200 nên hơi mềm ở màn hình mật độ cao; chưa thử trên thiết bị và trình đọc màn hình thật.

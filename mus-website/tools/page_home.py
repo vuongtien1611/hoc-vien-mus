@@ -6,6 +6,8 @@ from ui import (btn, consult_btn, course, course_card, cta_band, icon, img, layo
 
 # (ảnh, alt, nhãn, tiêu đề, mô tả, vị trí ảnh, tông chữ)
 SLIDES = [
+    ("home/hero-4", "Lễ tốt nghiệp học viên Viện Thiết kế Trang sức MUS", "Lễ tốt nghiệp · Học viên MUS",
+     "Vững tay nghề,<br>sẵn sàng tỏa sáng.", "Đồng hành cùng học viên từ những buổi học đầu tiên đến ngày tốt nghiệp và bước vào nghề.", "50% 45%", "light"),
     ("home/hero-1", "Nghệ nhân trẻ chế tác trang sức bên cửa sổ nhìn ra thành phố", "MUS Jewellery Institute",
      "Sáng tạo<br>không giới hạn.", "Đào tạo thiết kế và chế tác trang sức trong môi trường nghệ thuật chuyên nghiệp.", "50% 40%", "dark"),
     ("home/hero-2", "Người mẫu đeo dây chuyền kim cương giữa những dải lụa trong suốt", "Thiết kế trang sức",
@@ -25,7 +27,7 @@ def hero():
     for i, (image, alt, label, title, text, pos, tone) in enumerate(SLIDES):
         tag = "h1" if i == 0 else "h2"
         slides.append(f'''<div class="hero__slide hero__slide--{tone}{" is-active" if i == 0 else ""}" role="group" aria-roledescription="slide" aria-label="{i + 1} trên {len(SLIDES)}" style="--pos:{pos}">
-      <div class="hero__bg"><picture><source media="(max-width: 767px)" srcset="{mobile_set(image)}" sizes="100vw">{img(image, alt, "100vw", eager=i == 0)}</picture></div>
+      <div class="hero__bg"><picture><source media="(max-width: 1099px)" srcset="{mobile_set(image)}" sizes="100vw">{img(image, alt, "100vw", eager=i == 0)}</picture></div>
       <div class="container hero__content">
         <div class="hero__text">
           <span class="label">{label}</span>

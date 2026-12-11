@@ -294,12 +294,13 @@ def form(prefix, kind="full", selected="", submit="Đăng ký nhận thông tin"
 # ---------------------------------------------------------------- header / footer
 NAV = [
     ("home", "index.html", "Trang chủ", None),
-    ("about", "about.html", "Về MUS", [("about.html", "Giới thiệu Viện MUS"), ("lecturers.html", "Đội ngũ giảng viên"), ("contact.html", "Liên hệ")]),
+    ("about", "about.html", "Về MUS", [("about.html", "Giới thiệu Viện MUS"), ("lecturers.html", "Đội ngũ giảng viên")]),
     ("courses", "courses.html", "Đào tạo", "mega"),
     ("admissions", "admissions.html", "Tuyển sinh", None),
     ("gallery", "gallery.html", "Tác phẩm", None),
     ("events", "events.html", "Workshop", None),
     ("news", "news.html", "Tin tức", None),
+    ("contact", "contact.html", "Liên hệ", None),
 ]
 
 MEGA_GROUPS = [
@@ -312,17 +313,11 @@ MEGA_FEATURED = ["design-3d", "diamond-design"]
 
 
 def brand(eager=True):
-    logo = variants_logo("logo-emblem")
+    """Logo chính thức của MUS (file gốc, chỉ đổi kích thước/định dạng), hiển thị vuông đúng tỷ lệ."""
+    b = "assets/images/branding"
     return f'''<a class="brand" href="index.html">
-      <img src="{logo[0]}" width="{logo[1]}" height="{logo[2]}" alt=""{"" if eager else ' loading="lazy"'}>
-      <span class="brand__name"><small>Viện Thiết kế &amp; Chế tác </small><span>Trang sức MUS</span></span><span class="sr-only"> — về trang chủ</span>
+      <img src="{b}/logo-104.webp" srcset="{b}/logo-104.webp 104w, {b}/logo-200.webp 200w" sizes="60px" width="60" height="60" alt="MUS Jewelry Design Institute — về trang chủ"{"" if eager else ' loading="lazy"'}>
     </a>'''
-
-
-def variants_logo(stem):
-    p = IMG_DIR / "branding" / f"{stem}.webp"
-    w, h = _webp_size(p)
-    return f"assets/images/branding/{stem}.webp", w, h
 
 
 def _current(href, filename):
@@ -347,7 +342,6 @@ def _mega(filename):
 
 
 def header(active, filename):
-    active = "about" if active == "contact" else active
     desk, mob = [], []
     for key, href, label, sub in NAV:
         cls = " is-active" if key == active else ""
@@ -428,11 +422,10 @@ def footer():
     contact.append('<a href="contact.html">Gửi liên hệ</a>')
     credit = '<span>Thiết kế website: VMAX</span>' if C.SHOW_AGENCY_CREDIT else ""
     demo = '<span>Bản demo giao diện — hình ảnh và nội dung đào tạo mang tính minh họa.</span>' if C.DEMO_NOTES else ""
-    full = variants_logo("logo-full")
     return f'''<footer class="site-footer" data-hide-cta>
   <div class="container footer-grid">
     <div class="footer-brand">
-      <img src="{full[0]}" width="{full[1]}" height="{full[2]}" alt="Logo MUS Jewelry Design Institute" loading="lazy">
+      <img src="assets/images/branding/logo-200.webp" width="96" height="96" alt="Logo MUS Jewelry Design Institute" loading="lazy">
       <strong>{C.BRAND.replace("&", "&amp;")}</strong>
       <p>Nghệ thuật kiến tạo trang sức — đào tạo thiết kế và chế tác chuyên sâu.</p>
     </div>
@@ -481,7 +474,7 @@ def organization_schema():
         "@type": ["Organization", "EducationalOrganization"],
         "name": C.BRAND,
         "alternateName": "MUS Jewelry Design Institute",
-        "logo": abs_url("assets/images/branding/logo-512.png"),
+        "logo": abs_url("assets/images/branding/logo-200.png"),
         "address": {"@type": "PostalAddress", "addressLocality": C.CITY, "addressCountry": "VN"},
         "sameAs": [C.FANPAGE],
     }
@@ -548,7 +541,7 @@ def layout(filename, title, desc, body, css=(), active="", crumbs=None, schema=(
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{escape(full_title, quote=False)}</title>
 <meta name="description" content="{escape(desc, quote=True)}">
-{robots}<meta name="theme-color" content="#F8F5F1">
+{robots}<meta name="theme-color" content="#F8F6F2">
 {head_extra}<meta property="og:type" content="website">
 <meta property="og:locale" content="vi_VN">
 <meta property="og:site_name" content="{escape(C.BRAND)}">

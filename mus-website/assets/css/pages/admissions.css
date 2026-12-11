@@ -1,26 +1,26 @@
 .programs { list-style: none; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px; }
 .programs a { display: block; }
 .programs .media { display: block; }
-.programs a:hover .program__name { color: var(--emerald); }
-.program__num { display: block; margin-top: 14px; font-family: var(--serif); color: var(--gold-ink); }
+.programs a:hover .program__name { color: var(--blue); }
+.program__num { display: block; margin-top: 14px; font-family: var(--serif); color: var(--blue); }
 .program__name { display: block; font-family: var(--serif); font-size: 1.3rem; line-height: 1.3; transition: color var(--t); }
 
 .schedule-chips { margin-bottom: 26px; }
-.schedule { background: var(--white); border-top: 1px solid var(--ink); }
+.schedule { background: var(--white); border-top: 1px solid var(--blue); }
 .schedule th, .schedule td { padding: 18px 20px; vertical-align: middle; }
 .schedule tbody th { font-family: var(--serif); font-size: 1.25rem; font-weight: 600; }
-.schedule tbody th a:hover { color: var(--emerald); }
+.schedule tbody th a:hover { color: var(--blue); }
 .schedule td:last-child { text-align: right; }
 
 .flow { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
 .flow li { position: relative; text-align: center; }
-.flow li:not(:last-child)::after { content: ""; position: absolute; top: 32px; left: calc(50% + 46px); width: calc(100% - 68px); height: 1px; background: var(--line-dark); }
+.flow li:not(:last-child)::after { content: ""; position: absolute; top: 32px; left: calc(50% + 46px); width: calc(100% - 68px); height: 1px; background: var(--border); }
 .flow__num { display: grid; place-items: center; width: 64px; height: 64px; margin: 0 auto 22px; border: 1px solid var(--champagne); border-radius: 50%; font-family: var(--serif); font-size: 1.6rem; line-height: 1; color: var(--champagne); }
 .flow h3 { font-size: 1.4rem; }
 .flow p { margin: 8px auto 0; max-width: 260px; color: var(--text-2); font-size: .9rem; }
 
 .admission-photo { margin-top: 28px; max-width: 440px; }
-.features a { text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 3px; }
+.features a { text-decoration: underline; text-decoration-color: var(--champagne); text-underline-offset: 3px; }
 
 @media (max-width: 1023px) {
   .programs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -31,7 +31,7 @@
   .schedule thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   .schedule, .schedule tbody, .schedule tr, .schedule th, .schedule td { display: block; width: 100%; }
   .schedule { background: transparent; border-top: 0; }
-  .schedule tr { background: var(--white); border-top: 1px solid var(--ink); margin-bottom: 16px; padding: 18px; }
+  .schedule tr { background: var(--white); border-top: 1px solid var(--blue); margin-bottom: 16px; padding: 18px; }
   .schedule th, .schedule td { padding: 6px 0; border: 0; }
   .schedule td[data-label] { display: flex; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--border); }
   .schedule td[data-label]::before { content: attr(data-label); color: var(--text-2); }

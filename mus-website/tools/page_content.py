@@ -437,7 +437,7 @@ def privacy():
       <p>Ảnh trên bản demo dùng giấy phép mở hoặc thuộc phạm vi công cộng và <strong>không phải hình ảnh của MUS</strong>. Ảnh đã được cắt khung, thu nhỏ, chuyển sang WebP. Các ảnh theo giấy phép CC BY-SA sau khi chỉnh sửa vẫn được chia sẻ theo cùng giấy phép.</p>
       <ul>
         <li>Mô hình 3D (khung dây và phối cảnh nhẫn) được dựng bằng mã riêng cho bản demo.</li>
-        <li>Logo MUS lấy từ ảnh đại diện công khai trên Fanpage của viện và đổi sang tông champagne; MUS cần cung cấp tệp logo gốc.</li>
+        <li>Logo MUS là tệp logo chính thức do MUS cung cấp, chỉ được đổi kích thước và định dạng, không vẽ lại hay đổi màu.</li>
         <li>Phông Playfair Display và Be Vietnam Pro dùng theo giấy phép SIL Open Font License.</li>
         <li>Các ảnh chân dung, không gian xưởng và trang sức champagne trên website (trang chủ, banner, thư viện tác phẩm, giảng viên, tin tức…) do chủ dự án cung cấp để minh họa giao diện (không nằm trong danh sách bên dưới). Đây là hình minh họa, <strong>không phải học viên, giảng viên, cơ sở hay sản phẩm thực của MUS</strong>; nguồn gốc và quyền sử dụng cần được MUS xác nhận trước khi vận hành chính thức.</li>
       </ul>

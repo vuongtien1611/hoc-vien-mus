@@ -1,10 +1,10 @@
 /* Tìm kiếm */
-.search-hero { background: var(--blush); color: var(--text); padding-block: clamp(56px, 9vw, 120px) clamp(40px, 6vw, 72px); }
+.search-hero { background: var(--tone-blush); color: var(--text); padding-block: clamp(56px, 9vw, 120px) clamp(40px, 6vw, 72px); }
 .search-hero h1 { margin-top: 14px; font-size: var(--fs-h1); }
 .search-big { display: flex; gap: 12px; margin-top: 32px; }
-.search-big input { flex: 1; min-width: 0; min-height: 58px; padding: 12px 20px; background: var(--white); color: var(--ink); border: 1px solid #D5CCBA; border-radius: 0; font-size: 1.0625rem; }
-.search-big input::placeholder { color: #8A8478; }
-.search-big input:focus-visible { outline: 0; border-color: var(--ink); box-shadow: 0 0 0 1px var(--ink); }
+.search-big input { flex: 1; min-width: 0; min-height: 58px; padding: 12px 20px; background: var(--white); color: var(--ink); border: 1px solid var(--border-strong); border-radius: 0; font-size: 1.0625rem; }
+.search-big input::placeholder { color: var(--text-2); }
+.search-big input:focus-visible { outline: 0; border-color: var(--blue); box-shadow: 0 0 0 1px var(--blue); }
 .search-suggest { margin-top: 20px; }
 .search-status { color: var(--text-2); margin-bottom: 20px; }
 .results { list-style: none; margin-top: 24px; }
@@ -12,13 +12,13 @@
 .result:first-child { border-top: 1px solid var(--border); }
 .result__link { display: block; padding-block: 24px; transition: padding var(--t); }
 .result__link:hover { padding-left: 14px; }
-.result__type { font-size: .6875rem; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; color: var(--emerald); }
+.result__type { font-size: .6875rem; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; color: var(--blue); }
 .result__title { margin-top: 6px; font-size: var(--fs-h4); }
-.result__link:hover .result__title { color: var(--emerald); }
+.result__link:hover .result__title { color: var(--blue); }
 .result__desc { margin-top: 6px; font-size: .9rem; color: var(--text-2); }
 
 /* Trang pháp lý */
-.plain-hero { background: var(--cream); color: var(--text); padding-block: clamp(56px, 9vw, 112px) clamp(36px, 5vw, 64px); }
+.plain-hero { background: var(--blue-light); color: var(--text); padding-block: clamp(56px, 9vw, 112px) clamp(36px, 5vw, 64px); }
 .plain-hero h1 { margin-top: 14px; font-size: var(--fs-h1); }
 .plain-hero p { margin-top: 12px; color: var(--text-2); }
 .legal { display: grid; grid-template-columns: 260px minmax(0, 760px); gap: clamp(32px, 6vw, 96px); align-items: start; }
@@ -29,19 +29,19 @@
 .toc a:hover { color: var(--text); }
 .legal .prose h2:first-child { margin-top: 0; }
 .legal .prose h2, #nguon-anh { scroll-margin-top: calc(var(--header-h) + 16px); }
-.legal code { font-size: .9em; background: var(--cream); padding: 2px 6px; }
+.legal code { font-size: .9em; background: var(--blue-light); padding: 2px 6px; }
 .credits-intro { max-width: 860px; font-size: .9375rem; }
 .credits { margin-top: 32px; background: var(--white); border: 1px solid var(--border); }
 .credits summary { cursor: pointer; padding: 18px 22px; font-weight: 500; }
 .credits .table-wrap { padding: 0 22px 12px; max-height: 70vh; overflow: auto; }
 .credits .table { min-width: 640px; font-size: .8125rem; }
 .credits .table th, .credits .table td { overflow-wrap: anywhere; }
-.credits .table a { text-decoration: underline; text-decoration-color: var(--gold); }
+.credits .table a { text-decoration: underline; text-decoration-color: var(--champagne); }
 
 /* 404 */
 .lost { background: var(--tint); }
 .lost__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 96px); align-items: center; min-height: calc(100vh - var(--announce-h) - var(--header-h)); min-height: calc(100svh - var(--announce-h) - var(--header-h)); padding-block: 56px; }
-.lost__num { font-family: var(--serif); font-size: clamp(6rem, 18vw, 13rem); line-height: 1; color: var(--emerald); }
+.lost__num { font-family: var(--serif); font-size: clamp(6rem, 18vw, 13rem); line-height: 1; color: var(--blue); }
 .lost h1 { margin-top: 8px; font-size: var(--fs-h1); }
 .lost h1 + p { max-width: 460px; margin-top: 18px; color: var(--text-2); }
 .lost .actions { margin-top: 32px; }

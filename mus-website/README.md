@@ -68,8 +68,8 @@ tools/                Bộ sinh trang bằng Python (xem bên dưới)
 
 ### Thiết kế chung
 
-- **Token** (`variables.css`) — hướng *Modern Luxury*: nền `#FFFFFF` / ivory `#F8F5F1` / beige `#EFE7DF`, nhấn champagne `#C4AE92` (chỉ làm điểm nhấn), chữ `#151515` / `#666666`, viền `#E5E0DA`. Phông: Playfair Display (tiêu đề) + Be Vietnam Pro (nội dung), cỡ chữ `clamp()`. Container 1520px, lề 4–6%, khoảng cách section 48–80px, bo góc 0, nút đen chữ trắng, chuyển động 250–400ms.
-- **Component dùng chung:** header một tầng (sticky 76px, dropdown/mega, off-canvas + accordion; không có thanh thông báo), footer gọn, nút, thẻ khóa học, form, modal tư vấn, hộp tìm kiếm, toast, nút về đầu trang, slider/carousel, lightbox, accordion, tabs, bộ lọc.
+- **Token** (`variables.css`) — hướng *Royal Blue Luxury*, màu lấy từ logo chính thức: Brand `#00508E`, Deep `#00365F`, Light `#EAF2F8`, vàng logo `#F4E63A` (chỉ chấm nhỏ trên nền xanh), champagne `#C5A573`, ivory `#F8F6F2`, chữ `#151515` / `#666666`, viền `#E1E5E9`. Mọi màu chỉ khai báo trong `variables.css`; các file khác dùng biến. Chi tiết ở `DESIGN_SYSTEM.md`. Phông: Playfair Display + Be Vietnam Pro. Bo góc 0, nút xanh chữ trắng, chuyển động 250–400ms.
+- **Component dùng chung:** header một tầng (sticky 80px, logo chính thức 60px, dropdown/mega, off-canvas + accordion; không có thanh thông báo), footer gọn, nút, thẻ khóa học, form, modal tư vấn, hộp tìm kiếm, toast, nút về đầu trang, slider/carousel, lightbox, accordion, tabs, bộ lọc.
 - **JS:** script cổ điển `defer`, không module, mỗi tính năng một file; trang chỉ nạp file cần dùng.
 - **Hiệu ứng:** reveal khi cuộn, stagger, parallax nhẹ — tắt hoàn toàn khi `prefers-reduced-motion`. Không bật JS thì nội dung vẫn hiển thị đầy đủ.
 
@@ -114,7 +114,7 @@ Hiện các mục dưới đây **chưa có dữ liệu thật** nên website gh
 
 | # | Hạng mục | Ghi chú |
 |---|---|---|
-| 1 | **Logo gốc (vector SVG/AI) và bộ nhận diện** | Logo hiện lấy từ ảnh đại diện công khai của Fanpage, độ phân giải thấp, đã đổi sang tông champagne |
+| 1 | **Logo gốc (vector SVG/AI) và bộ nhận diện** | Website đang dùng file logo JPG 200×200 chính thức (giữ nguyên hình và màu). Cần bản vector/PNG nền trong suốt độ phân giải cao để logo sắc nét hơn ở màn hình lớn |
 | 2 | **Địa chỉ, hotline, email, giờ làm việc, link nhúng Google Maps** | Điền vào `tools/config.py`; bản đồ chỉ hiển thị khi có địa chỉ xác nhận |
 | 3 | **Tên miền chính thức** | Để sinh canonical/OG/sitemap/JSON-LD đúng |
 | 4 | **Thông tin từng khóa học** | Thời lượng, học phí, lịch khai giảng, hình thức, điều kiện đầu vào, phần mềm/dụng cụ, chính sách chứng nhận, quy mô lớp. Lộ trình học hiện là **đề xuất** |

@@ -286,7 +286,7 @@ def admissions():
   </div>
 </section>
 
-<section class="section section--emerald">
+<section class="section section--deep">
   <div class="container">
     {section_head("Quy trình", "Bốn bước ghi danh")}
     <ol class="flow" data-stagger="110">{process_html}</ol>

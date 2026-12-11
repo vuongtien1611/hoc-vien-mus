@@ -6,13 +6,14 @@ main { display: block; }
 main:focus { outline: none; }
 .section { padding-block: var(--space-section); position: relative; background: var(--tint-bg, transparent); }
 .section--tight { padding-block: clamp(44px, 6vw, 84px); }
-.section--cream { --tint-bg: var(--soft); }
-.section--white { --tint-bg: var(--white); }
-.section--blush { --tint-bg: var(--blush); }
-.section--mint { --tint-bg: var(--mint); }
-.section--sky { --tint-bg: var(--sky); }
-/* Không còn nền tối/xanh: các lớp cũ được quy về beige nhẹ */
-.section--emerald, .section--brown, .section--dark { --tint-bg: var(--soft); }
+.section--cream, .section--white { --tint-bg: var(--white); }
+.section--blush { --tint-bg: var(--ivory); }
+.section--mint, .section--sky { --tint-bg: var(--blue-light); }
+/* Nền xanh sâu: chữ trắng, đường kẻ mảnh, nút sáng */
+.section--deep, .on-dark, .cta-band, .featured { --tint-bg: var(--blue-deep); --text: var(--on-dark); --ink: var(--on-dark); --text-2: var(--on-dark-2); --border: var(--line-dark); --blue: var(--white); color: var(--on-dark); }
+.section--deep .btn, .on-dark .btn, .cta-band .btn, .featured .btn { --bg: var(--white); --fg: var(--blue-deep); --bd: var(--white); --hv: var(--champagne); --hv-fg: var(--blue-deep); }
+.section--deep .btn--outline, .on-dark .btn--outline, .cta-band .btn--outline, .featured .btn--outline { --bg: transparent; --fg: var(--white); --bd: rgb(255 255 255 / .6); --hv: var(--white); --hv-fg: var(--blue-deep); }
+.section--deep :focus-visible, .on-dark :focus-visible, .cta-band :focus-visible, .featured :focus-visible, .site-footer :focus-visible { outline-color: var(--yellow); }
 .grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: clamp(16px, 2.4vw, 32px); row-gap: 40px; }
 .col-4 { grid-column: span 4; }
 .col-5 { grid-column: span 5; }
@@ -41,8 +42,10 @@ main:focus { outline: none; }
 .section-head--left p { margin-inline: 0; }
 .section-head--left .label::before { display: block; }
 
-.skip-link { position: fixed; left: 16px; top: -100px; z-index: 400; background: var(--ink); color: var(--white); padding: 12px 18px; font-weight: 500; }
+.skip-link { position: fixed; left: 16px; top: -100px; z-index: 400; background: var(--blue); color: var(--white); padding: 12px 18px; font-weight: 500; }
 .skip-link:focus { top: 12px; }
 .sr-only { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 html.has-dialog { overflow: hidden; }
+.section--deep .label::before, .on-dark .label::before, .featured .label::before { background: var(--yellow); }
+.section--deep .demo-note, .on-dark .demo-note { background: transparent; }
